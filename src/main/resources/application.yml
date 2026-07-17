@@ -1,0 +1,21 @@
+
+spring:
+  profiles:
+    active: local
+
+translate:
+  pages:
+    dir: ./translated-pages
+  llm:
+    base-url: https://api.deepseek.com/v1
+    api-key: ${DEEPSEEK_API_KEY:}
+    model: deepseek-chat
+
+agent:
+  redis:
+    host: ${REDIS_HOST:127.0.0.1}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:}
+  elasticsearch:
+    url: ${ES_URL:http://localhost:9200}
+    index: travel-guide
